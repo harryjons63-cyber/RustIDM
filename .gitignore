@@ -1,0 +1,26 @@
+# Rust & Tauri build artifacts
+/target/
+**/target/
+*.rs.bk
+
+# Frontend dependencies & build outputs
+app/node_modules/
+app/dist/
+node_modules/
+dist/
+
+# Release binaries & machine-specific manifests (distributed via GitHub Releases)
+release/
+
+# Local SQLite databases & logs
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.log
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+.env
+.env.*

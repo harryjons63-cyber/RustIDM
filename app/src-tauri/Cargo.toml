@@ -1,0 +1,27 @@
+[package]
+name = "rust-idm-app"
+version.workspace = true
+edition.workspace = true
+
+[lib]
+name = "rust_idm_app_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[features]
+custom-protocol = ["tauri/custom-protocol"]
+
+[dependencies]
+tauri = { version = "2", features = ["tray-icon"] }
+core-engine = { path = "../../crates/core-engine" }
+media-reels = { path = "../../crates/media-reels" }
+storage = { path = "../../crates/storage" }
+tokio.workspace = true
+tokio-util.workspace = true
+reqwest.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+uuid.workspace = true
+chrono.workspace = true

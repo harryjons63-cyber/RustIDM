@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "RustIDM — مدير التحميل والريلز",
+  "version": "0.2.0",
+  "description": "إرسال روابط التحميل والريلزات مباشرة من المتصفح إلى تطبيق RustIDM مع زر تحميل تلقائي للفيديوهات.",
+  "permissions": ["contextMenus", "activeTab", "downloads", "storage", "nativeMessaging"],
+  "host_permissions": ["http://127.0.0.1:47621/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/16.png",
+      "48": "icons/48.png",
+      "128": "icons/128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/16.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  }
+}

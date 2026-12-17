@@ -1,0 +1,12 @@
+[package]
+name = "native-host"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "rust-idm-host"
+path = "src/main.rs"
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true

@@ -1,0 +1,56 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "RustIDM",
+  "version": "0.1.0",
+  "identifier": "com.rustidm.app",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:1420",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "RustIDM — مدير التحميل والريلز",
+        "width": 1120,
+        "height": 740,
+        "minWidth": 860,
+        "minHeight": 560
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["msi", "nsis"],
+    "publisher": "RustIDM",
+    "shortDescription": "Fast Multi-Segment Download & Reels Manager",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/icon.ico"
+    ],
+    "resources": {
+      "../../release/rust-idm-host.exe": "rust-idm-host.exe",
+      "../../extension/manifest.json": "extension/manifest.json",
+      "../../extension/background.js": "extension/background.js",
+      "../../extension/content.js": "extension/content.js",
+      "../../extension/content.css": "extension/content.css",
+      "../../extension/popup.html": "extension/popup.html",
+      "../../extension/popup.css": "extension/popup.css",
+      "../../extension/popup.js": "extension/popup.js",
+      "../../extension/README.md": "extension/README.md",
+      "../../extension/register-native-host.ps1": "extension/register-native-host.ps1",
+      "../../extension/icons/*": "extension/icons/"
+    },
+    "windows": {
+      "nsis": {
+        "installMode": "currentUser"
+      }
+    }
+  }
+}

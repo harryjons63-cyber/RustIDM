@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="mintTeal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#74f0b4"/>
+      <stop offset="100%" stop-color="#11b8a6"/>
+    </linearGradient>
+    <linearGradient id="docWhite" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#e0fcf5"/>
+    </linearGradient>
+    <mask id="playCutout">
+      <rect width="128" height="128" fill="white"/>
+      <path d="M56 50 L56 75 L76 62.5 Z" fill="black" stroke="black" stroke-width="3" stroke-linejoin="round"/>
+    </mask>
+  </defs>
+  <rect x="6" y="6" width="116" height="116" rx="28" fill="url(#mintTeal)"/>
+  <g mask="url(#playCutout)">
+    <path d="M46 29 C46 25 49 22 53 22 L68 22 L84 38 L84 64 L96 64 C101 64 103 70 99 74 L68 104 C65.5 106.5 62.5 106.5 60 104 L29 74 C25 70 27 64 32 64 L44 64 L44 29 Z" fill="url(#docWhite)"/>
+  </g>
+</svg>

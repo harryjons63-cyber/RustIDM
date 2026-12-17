@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RustIDM</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header class="header">
+        <div>
+          <div class="title">RustIDM</div>
+          <div class="subtitle">مدير التحميل والريلز</div>
+        </div>
+        <span id="status-badge" class="badge badge-offline">جاري الفحص...</span>
+      </header>
+
+      <div class="section">
+        <label for="quality" class="label">جودة الريلز / الفيديو</label>
+        <select id="quality" class="select">
+          <option value="best_mp4">أفضل جودة MP4 (فيديو + صوت)</option>
+          <option value="height1080">دقة 1080p (MP4)</option>
+          <option value="height720">دقة 720p (MP4)</option>
+          <option value="audio_mp3">صوت فقط MP3</option>
+        </select>
+      </div>
+
+      <button id="btn-download-page" class="primary-btn" type="button">
+        تحميل الصفحة الحالية كريلز / فيديو
+      </button>
+
+      <label class="toggle-row">
+        <input id="auto-intercept" type="checkbox" />
+        <span>التقاط تحميلات المتصفح تلقائياً</span>
+      </label>
+
+      <div id="feedback" class="feedback"></div>
+    </div>
+    <script src="popup.js"></script>
+  </body>
+</html>
